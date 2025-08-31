@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Calcular Área del Triángulo</title>
+</head>
+<body>
+<h1>ÁREA DE UN TRIÁNGULO</h1>
+<form action="Cejercicio01.jsp" method="post">
+<label for="Th">Altura:</label>
+<input type="text" id="Th" name="Th" required>
+<br>
+<br>
+<label for="Tb">Base:</label>
+<input type="text" id="Tb" name="Tb" required>
+<br><br>
+<button type="submit">Calcular el Área</button>
+</form>
+<br>
+<input type="text" id="resultado" name="resultado" readonly>
+
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const area = urlParams.get('area');
+    if(area){
+        document.getElementById('resultado').value = area;
+    }
+</script>
+
+</body>
+</html>

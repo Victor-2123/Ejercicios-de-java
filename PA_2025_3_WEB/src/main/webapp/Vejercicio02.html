@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>Punto de Venta</h1>
+<form action = "Cejercicio02.jsp" method="post">
+<label for="Producto1">Producto 1</label>
+<input type = "text" id ="Tprecio1" name = "precio1" required>
+<br>
+<br>
+<label for = "Producto2">Producto 2</label>
+<input type = "text" id="Tprecio2" name = "precio2" required>
+<br>
+<br>
+<label for = "Producto3">Producto 3</label>
+<input type = "text" id = "Tprecio3" name = "precio3" required>
+<br>
+<br>
+<button type ="submit">Calcular</button>
+<br>
+<br>
+</form>
+
+<label for = "Subtotal">Subtotal</label>
+<input type = "text" id = "Tsubtotal"  readonly>
+<br>
+<br>
+<label for="iva">Iva</label>
+<input type = "text" id = "Tiva"  readonly>
+<br>
+<br>
+<label for = "total">Total </label>
+<input type = "text" id = "Ttotal"  readonly>
+
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const subtotal = urlParams.get('stotal');
+    const iva = urlParams.get('iva');
+    const total = urlParams.get('Total');
+
+console.log("stotal:", subtotal);
+    console.log("iva:", iva);
+    console.log("total:", total);
+    
+    if(subtotal) document.getElementById('Tsubtotal').value = subtotal;
+    if(iva) document.getElementById('Tiva').value = iva;
+    if(total) document.getElementById('Ttotal').value = total;
+</script>
+</body>
+</html>
+///Mandujano Bautista Victor
+///Matricula: 2243330355
+
+
+
+
